@@ -19,7 +19,7 @@ Correspondence to: [CORRESPONDING_EMAIL_PLACEHOLDER]
 
 **Main outcome measures:** Study-level effect match rate across all audited outcomes (strict <=5%, moderate <=10% relative difference), review-level reproducibility classification on a prespecified primary outcome per review (reproduced, minor discrepancy, major discrepancy, insufficient coverage), and error taxonomy.
 
-**Results:** Of 14,340 study outcomes across 501 reviews, 1,747 (12.2%) had an extraction source (PDF or CT.gov). Among those, 128 (7.3%) achieved strict-match and 222 (12.7%) moderate-match reproducibility. Using the prespecified primary outcome per review for one-row-per-review classification, 11 reviews were assessable: 1 was fully reproduced, 4 showed minor discrepancies, 1 showed a major discrepancy, and 5 had insufficient coverage. The dominant barrier was PDF availability: 87.8% of study outcomes lacked an accessible PDF. The CT.gov API pathway contributed 59 additional matches (+36% relative improvement). Median between-study heterogeneity (I-squared) across reviews was 22.2%.
+**Results:** Of 14,340 study outcomes across 501 reviews, 1,747 (12.2%) had an extraction source (PDF or CT.gov). Among those, 128 (7.3%) achieved strict-match and 222 (12.7%) moderate-match reproducibility. Using the prespecified primary outcome per review for one-row-per-review classification, 11 reviews were assessable: 1 was fully reproduced, 7 showed minor discrepancies and 3 showed a major discrepancy (the other 490 reviews had insufficient coverage). The dominant barrier was PDF availability: 87.8% of study outcomes lacked an accessible PDF. The CT.gov API pathway contributed 59 additional matches (+36% relative improvement). Median between-study heterogeneity (I-squared) across reviews was 22.2%.
 
 **Conclusions:** Automated reproducibility auditing of Cochrane meta-analyses is technically feasible but severely constrained by open-access PDF availability. Among studies with accessible sources, reproducibility rates are moderate (12.7%). The CT.gov structured results pathway provides a valuable supplementary extraction channel. Universal open access to trial reports is a prerequisite for systematic reproducibility verification of the evidence base.
 
@@ -150,17 +150,16 @@ Table 2 shows study-level results stratified by inferred effect type for the pre
 
 ### Review-level classification
 
-Using the prespecified primary outcome per review, 67 of 501 reviews (13.4%) had at least one study-level extraction, but only 11 (2.2%) met the minimum 30% k_coverage threshold for review-level assessment (Table 3). Among these 11, one was classified as fully reproduced (same direction, significance, and <=10% pooled difference with >=50% coverage), four showed minor discrepancies (same direction and significance but >10% difference), and one showed a major discrepancy (significance reversal).
+Using the prespecified primary outcome per review, 67 of 501 reviews (13.4%) had at least one study-level extraction, but only 11 (2.2%) met the minimum 30% k_coverage threshold for review-level assessment (Table 3). Among these 11, one was classified as fully reproduced (same direction, significance, and <=10% pooled difference with >=50% coverage), seven showed minor discrepancies (same direction and significance but >10% difference), and three showed a major discrepancy (significance reversal). The other 490 had insufficient coverage.
 
 **Table 3. Review-level reproducibility classification**
 
 | Classification | n | % of total | % of assessable |
 |---|---|---|---|
 | Reproduced | 1 | 0.2 | 9.1 |
-| Minor discrepancy | 4 | 0.8 | 36.4 |
-| Major discrepancy | 1 | 0.2 | 9.1 |
-| Insufficient coverage | 5 | 1.0 | 45.5 |
-| Not assessable | 490 | 97.8 | -- |
+| Minor discrepancy | 7 | 1.4 | 63.6 |
+| Major discrepancy | 3 | 0.6 | 27.3 |
+| Insufficient coverage (not assessable) | 490 | 97.8 | -- |
 | **Total** | **501** | **100.0** | -- |
 
 ### Error taxonomy
